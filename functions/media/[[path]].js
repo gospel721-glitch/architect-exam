@@ -28,6 +28,14 @@ async function getToken() {
   }
 }
 
+// Pages 传入的 path 段可能是已 URL 编码的，直接 encodeURI 会双重编码(%25)导致 B2 404。
+// 幂等处理：先解码一次再编码一次；已是明文则解码失败时回退。
+function toB2Path(p) {
+  let decoded = p;
+  try { decoded = decodeURIComponent(p); } catch (e) { /* 已是明文，无需解码 */ }
+  return encodeURI(decoded).replace(/%2F/g, '/');
+}
+
 export async function onRequest(context) {
   const path = (context.params.path || []).join('/');
   if (!path) return new Response('Not Found', { status: 404 });
@@ -37,7 +45,7 @@ export async function onRequest(context) {
   const range = context.request.headers.get('Range');
   if (range) headers['Range'] = range;
 
-  const b2Url = B2_DOWNLOAD + encodeURI(path).replace(/%2F/g, '/');
+  const b2Url = B2_DOWNLOAD + toB2Path(path);
   const upstream = await fetch(b2Url, { headers });
 
   if (upstream.status === 401 || upstream.status === 403) {
@@ -66,7 +74,12 @@ function buildHeaders(upstream, range) {
   const cr = upstream.headers.get('Content-Range');
   if (cr) h.set('Content-Range', cr);
   h.set('Accept-Ranges', 'bytes');
-  h.set('Cache-Control', 'public, max-age=86400');
+  // 成功响应长缓存（视频/PDF 提速）；错误响应不缓存，避免 CDN 缓存 404 后修复不生效
+  if (upstream.status >= 200 && upstream.status < 400) {
+    h.set('Cache-Control', 'public, max-age=86400');
+  } else {
+    h.set('Cache-Control', 'no-store');
+  }
   h.set('Access-Control-Allow-Origin', '*');
   return h;
 }
