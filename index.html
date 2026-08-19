@@ -165,7 +165,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 </div>
 <script>
 // ===== Question Data =====
-var 题 = [
+var questions = [
 {id:1,cat:"4+1视图模型",q:"4+1视图模型不包含的视图是（ ）。",opts:["逻辑视图","开发视图","物理视图","测试视图"],ans:3,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u30114+1\u89c6\u56fe\u6a21\u578b\u3002\u3010\u89e3\u6790\u30114+1\u89c6\u56fe\u7531Kruchten\u63d0\u51fa\uff0c\u5305\u542b\u903b\u8f91\u3001\u8fdb\u7a0b\u3001\u5f00\u53d1\u3001\u7269\u7406\u548c\u573a\u666f\u4e94\u4e2a\u89c6\u56fe\uff0c\u4e0d\u5305\u542b\u6d4b\u8bd5\u89c6\u56fe\u3002\u4f8b\u5982\uff1a\u903b\u8f91\u89c6\u56fe\u63cf\u8ff0\u529f\u80fd\u6a21\u5757\uff0c\u573a\u666f\u89c6\u56fe\u9a8c\u8bc1\u5176\u4ed6\u89c6\u56fe\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u300c+1\u300d\u5373\u573a\u666f\u89c6\u56fe\uff0c\u8d77\u6574\u5408\u9a8c\u8bc1\u4f5c\u7528\u3002"},
 {id:2,cat:"4+1视图模型",q:"架构描述中典型的4+1视图模型包括（ ）。",opts:["逻辑视图、进程视图、开发视图、物理视图和场景","逻辑视图、进程视图、开发视图、部署视图和场景","逻辑视图、进程视图、开发视图、物理视图和类视图","逻辑视图、进程视图、编写视图、物理视图和部署视图"],ans:0,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u30114+1\u89c6\u56fe\u7ec4\u6210\u3002\u3010\u89e3\u6790\u3011\u5305\u542b\u903b\u8f91\u3001\u8fdb\u7a0b\u3001\u5f00\u53d1\u3001\u7269\u7406\u548c\u573a\u666f\u89c6\u56fe\u3002\u4f8b\u5982\uff1aDeployment\u3001Class\u3001Writing\u5747\u4e0d\u5c5e\u4e8e4+1\u89c6\u56fe\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u8fdb\u7a0b\u89c6\u56fe\u4e5f\u79f0\u5e76\u53d1\u89c6\u56fe\uff0c\u5173\u6ce8\u5e76\u53d1\u4e0e\u540c\u6b65\u3002"},
 {id:3,cat:"架构风格分类",q:"对于语音识别、知识推理等问题复杂、解空间很大、求解过程不确定的一类软件系统，通常会采用（ ）架构风格。",opts:["事件驱动系统","黑板","管道-过滤器","分层系统"],ans:1,year:"2019/2020/2021/2022/2023/2024/2025",freq:8,explain:"\u3010\u8003\u70b9\u3011\u67b6\u6784\u98ce\u683c\u9009\u62e9\u3002\u3010\u89e3\u6790\u3011\u9ed1\u677f\u67b6\u6784\u9002\u7528\u4e8e\u89e3\u7a7a\u95f4\u5927\u3001\u6c42\u89e3\u4e0d\u786e\u5b9a\u7684\u95ee\u9898\uff0c\u5982\u8bed\u97f3\u8bc6\u522b\u3001\u77e5\u8bc6\u63a8\u7406\u3002\u4f8b\u5982\uff1a\u591a\u4e2a\u77e5\u8bc6\u6e90\u72ec\u7acb\u8fd0\u884c\uff0c\u901a\u8fc7\u9ed1\u677f\u5171\u4eab\u4e2d\u95f4\u7ed3\u679c\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u9ed1\u677f\u5c5e\u4e8e\u72ec\u7acb\u6784\u4ef6\u4f53\u7cfb\u7ed3\u6784\u98ce\u683c\u3002"},
@@ -224,7 +224,7 @@ var 题 = [
 {id:56,cat:"死锁四个必要条件",q:"在银行家算法中，如果一个进程的资源请求会导致系统进入不安全状态，则该请求（ ）。",opts:["会被立即满足","不会被满足","会被部分满足","会被延迟满足"],ans:1,year:"2019/2020/2021/2022/2023/2024/2025",freq:6,explain:"\u3010\u8003\u70b9\u3011\u94f6\u884c\u5bb6\u7b97\u6cd5\u3002\u3010\u89e3\u6790\u3011\u4e0d\u5b89\u5168\u72b6\u6001\u7684\u8bf7\u6c42\u4e0d\u4f1a\u88ab\u6ee1\u8db3\uff0c\u907f\u514d\u53ef\u80fd\u5bfc\u81f4\u6b7b\u9501\u3002\u4f8b\u5982\uff1a\u8fdb\u7a0bP\u8bf7\u6c42\u8d44\u6e90\u540e\uff0c\u5269\u4f59\u8d44\u6e90\u65e0\u6cd5\u6ee1\u8db3\u4efb\u4f55\u8fdb\u7a0b\u7684\u6700\u5927\u9700\u6c42\uff0c\u5219\u62d2\u7edd\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u94f6\u884c\u5bb6\u7b97\u6cd5\u662f\u6b7b\u9501\u907f\u514d\u7b56\u7565\uff0c\u4fdd\u6301\u7cfb\u7edf\u5b89\u5168\u72b6\u6001\u3002"},
 {id:57,cat:"死锁四个必要条件",q:"破坏循环等待条件可以通过哪种方式实现？",opts:["允许进程动态请求资源","将所有资源编号，强制进程按顺序申请资源","允许资源被剥夺并分配给其他进程","增加资源数量"],ans:1,year:"2019/2020/2021/2022/2023/2024/2025",freq:6,explain:"\u3010\u8003\u70b9\u3011\u7834\u574f\u5faa\u73af\u7b49\u5f85\u3002\u3010\u89e3\u6790\u3011\u5c06\u6240\u6709\u8d44\u6e90\u7f16\u53f7\uff0c\u5f3a\u5236\u8fdb\u7a0b\u6309\u987a\u5e8f\u7533\u8bf7\uff0c\u907f\u514d\u5faa\u73af\u7b49\u5f85\u3002\u4f8b\u5982\uff1a\u8d44\u6e90R1<R2\uff0c\u8fdb\u7a0b\u5fc5\u987b\u5148\u7533\u8bf7R1\u518d\u7533\u8bf7R2\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u8d44\u6e90\u7f16\u53f7\u6cd5\u662f\u9884\u9632\u6b7b\u9501\u7684\u9759\u6001\u7b56\u7565\u4e4b\u4e00\u3002"},
 {id:58,cat:"页面置换算法",q:"如果页面的访问顺序为（0,0,1,1,3,1,2），有2个页帧，按照FIFO页面置换算法，共产生（ ）次缺页中断。",opts:["3次","2次","4次","5次"],ans:2,year:"2019/2020/2021/2022",freq:4,explain:"\u3010\u8003\u70b9\u3011FIFO\u9875\u9762\u7f6e\u6362\u3002\u3010\u89e3\u6790\u3011\u8bbf\u95ee\u5e8f\u5217\u53bb\u91cd\u540e\u4e3a0,1,3,2\uff0cFIFO\u4f9d\u6b21\u66ff\u6362\u4ea7\u751f4\u6b21\u7f3a\u9875\u3002\u4f8b\u5982\uff1a\u7b2c\u4e00\u6b21\u8bbf\u95ee0\u7f3a\u9875\uff0c\u88c5\u51650\uff1b\u8bbf\u95ee1\u7f3a\u9875\uff0c\u88c5\u51651\uff1b\u8bbf\u95ee3\u7f3a\u9875\uff0c\u66ff\u63620\u88c5\u51653\uff1b\u8bbf\u95ee2\u7f3a\u9875\uff0c\u66ff\u63621\u88c5\u51652\u3002\u6269\u5c55\u77e5\u8bc6\uff1aFIFO\u53ef\u80fd\u5b58\u5728Belady\u5f02\u5e38\uff0c\u589e\u52a0\u9875\u5e27\u53cd\u800c\u7f3a\u9875\u589e\u591a\u3002"},
-{id:59,cat:"页面置换算法",q:"操作系统采用页式存储管理，用位图管理空闲页框，若页大小为4KB，物理内存为16GB，则位图所占内存空间大小是（ ）KB。",opts:["64","512","256","128"],ans:1,year:"2019/2020/2021/2022",freq:4,explain:"\u3010\u8003\u70b9\u3011\u4f4d\u56fe\u7ba1\u7406\u3002\u3010\u89e3\u6790\u301116GB/4KB=4M\u4e2a\u9875\u6846\uff0c\u6bcf\u4e2a\u75281bit\uff0c4M bits=512KB\u3002\u4f8b\u5982\uff1a16GB=2^34\u5b57\u8282\uff0c4KB=2^12\uff0c\u9875\u6846\u6570=2^22\uff0c\u4f4d\u56fe=2^22 bits=2^19\u5b57\u8282=512KB\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u4f4d\u56fe\u662f\u7a7a\u95f2\u5185\u5b58\u7ba1\u7406\u7684\u4e00\u79cd\u65b9\u6cd5\uff0c\u6bcf\u4f4d\u5bf9\u5e94\u4e00\u4e2a\u9875\u6846\u3002"},
+{id:59,cat:"页面置换算法",q:"操作系统采用页式存储管理，用位图管理空闲页框，若页大小为4KB，物理内存为16GB，则位图所占内存空间大小是（ ）KB。",opts:["64","512","256","128"],ans:1,year:"2019/2020/2021/2022",freq:4,explain:"\u3010\u8003\u70b9\u3011\u4f4d\u56fe\u7ba1\u7406\u3002\u3010\u89e3\u6790\u301116GB/4KB=4M\u4e2a\u9875\u6846\uff0c\u6bcf\u4e2a\u75281bit\uff0c4M位=512KB\u3002\u4f8b\u5982\uff1a16GB=2^34\u5b57\u8282\uff0c4KB=2^12\uff0c\u9875\u6846\u6570=2^22\uff0c\u4f4d\u56fe=2^22 bits=2^19\u5b57\u8282=512KB\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u4f4d\u56fe\u662f\u7a7a\u95f2\u5185\u5b58\u7ba1\u7406\u7684\u4e00\u79cd\u65b9\u6cd5\uff0c\u6bcf\u4f4d\u5bf9\u5e94\u4e00\u4e2a\u9875\u6846\u3002"},
 {id:60,cat:"TCP/IP协议",q:"以下属于传输层协议的是（ ）。",opts:["NFS和Telnet","TCP和UDP","FTP和SMTP","IP和ICMP"],ans:1,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011TCP/IP\u534f\u8bae\u5206\u5c42\u3002\u3010\u89e3\u6790\u3011TCP\u548cUDP\u662f\u4f20\u8f93\u5c42\u534f\u8bae\u3002NFS\u3001Telnet\u3001FTP\u3001SMTP\u662f\u5e94\u7528\u5c42\uff0cIP\u548cICMP\u662f\u7f51\u7edc\u5c42\u3002\u4f8b\u5982\uff1aTCP\u63d0\u4f9b\u53ef\u9760\u4f20\u8f93\uff0cUDP\u63d0\u4f9b\u5feb\u901f\u4f46\u4e0d\u53ef\u9760\u4f20\u8f93\u3002\u6269\u5c55\u77e5\u8bc6\uff1aTCP\u4e09\u6b21\u63e1\u624b\u5efa\u7acb\u8fde\u63a5\uff0cUDP\u65e0\u8fde\u63a5\u3002"},
 {id:61,cat:"TCP/IP协议",q:"路由器工作在OSI体系结构中的（ ）层。",opts:["网络","传输","数据链路","物理"],ans:0,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011OSI\u4e03\u5c42\u6a21\u578b\u3002\u3010\u89e3\u6790\u3011\u8def\u7531\u5668\u5de5\u4f5c\u5728\u7f51\u7edc\u5c42\uff0c\u8d1f\u8d23IP\u6570\u636e\u5305\u7684\u8f6c\u53d1\u548c\u8def\u7531\u3002\u4f8b\u5982\uff1a\u8def\u7531\u5668\u6839\u636eIP\u5730\u5740\u5c06\u6570\u636e\u5305\u8f6c\u53d1\u5230\u4e0b\u4e00\u8df3\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u4ea4\u6362\u673a\u5de5\u4f5c\u5728\u6570\u636e\u94fe\u8def\u5c42\uff0c\u96c6\u7ebf\u5668\u5de5\u4f5c\u5728\u7269\u7406\u5c42\u3002"},
 {id:62,cat:"TCP/IP协议",q:"开放系统互联安全体系的五类安全服务包括（ ）。",opts:["鉴别、访问控制、安全防御、数据机密性和抗抵赖性","鉴别、访问控制、数据机密性、数据完整性和安全防御","鉴别、访问控制、数据机密性、数据完整性和抗抵赖性","访问控制、安全防御、数据机密性、数据完整性和抗抵赖性"],ans:2,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011OSI\u5b89\u5168\u670d\u52a1\u3002\u3010\u89e3\u6790\u3011\u4e94\u7c7b\u5b89\u5168\u670d\u52a1\uff1a\u9274\u522b\u3001\u8bbf\u95ee\u63a7\u5236\u3001\u6570\u636e\u673a\u5bc6\u6027\u3001\u6570\u636e\u5b8c\u6574\u6027\u3001\u6297\u62b5\u8d56\u6027\uff0c\u4e0d\u5305\u62ec\u300c\u5b89\u5168\u9632\u5fa1\u300d\u3002\u4f8b\u5982\uff1a\u9274\u522b\u786e\u8ba4\u5b9e\u4f53\u8eab\u4efd\uff0c\u8bbf\u95ee\u63a7\u5236\u9650\u5236\u8d44\u6e90\u8bbf\u95ee\u3002\u6269\u5c55\u77e5\u8bc6\uff1aOSI\u5b89\u5168\u4f53\u7cfb\u8fd8\u5305\u62ec\u5b89\u5168\u673a\u5236\uff08\u52a0\u5bc6\u3001\u6570\u5b57\u7b7e\u540d\u7b49\uff09\u548c\u5b89\u5168\u7ba1\u7406\u3002"},
@@ -234,7 +234,7 @@ var 题 = [
 {id:66,cat:"著作权法",q:"为了研究软件内含的设计思想而安装、显示、传输或存储软件，可以不经软件著作权人许可，（ ）报酬。",opts:["可以不经软件著作权人许可，不向其支付报酬","可能向著作权人申请","需要向著作权人支付相应的报酬","经软件著作权人许可，可能不向其支付报酬"],ans:0,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011\u5408\u7406\u4f7f\u7528\u3002\u3010\u89e3\u6790\u3011\u4e3a\u7814\u7a76\u8f6f\u4ef6\u5185\u542b\u7684\u8bbe\u8ba1\u601d\u60f3\u800c\u5b89\u88c5\u3001\u663e\u793a\u3001\u4f20\u8f93\u6216\u5b58\u50a8\u8f6f\u4ef6\uff0c\u5c5e\u4e8e\u5408\u7406\u4f7f\u7528\uff0c\u53ef\u4e0d\u7ecf\u8bb8\u53ef\u3001\u4e0d\u652f\u4ed8\u62a5\u916c\u3002\u4f8b\u5982\uff1a\u5b66\u672f\u7814\u7a76\u4e2d\u53cd\u7f16\u8bd1\u8f6f\u4ef6\u4ee5\u7814\u7a76\u5176\u7b97\u6cd5\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u5408\u7406\u4f7f\u7528\u8fd8\u5305\u62ec\u4e2a\u4eba\u5b66\u4e60\u3001\u65b0\u95fb\u62a5\u9053\u7b49\u3002"},
 {id:67,cat:"著作权法",q:"职务发明创造中，与原单位有关的发明创造，在退休或劳动关系终止后（ ）内作出的，视为职务发明。",opts:["3个月","1年","6个月","18个月"],ans:1,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011\u804c\u52a1\u53d1\u660e\u3002\u3010\u89e3\u6790\u3011\u9000\u4f11\u6216\u52b3\u52a8\u5173\u7cfb\u7ec8\u6b62\u540e1\u5e74\u5185\u4f5c\u51fa\u7684\u4e0e\u539f\u5355\u4f4d\u6709\u5173\u7684\u53d1\u660e\u521b\u9020\u89c6\u4e3a\u804c\u52a1\u53d1\u660e\u3002\u4f8b\u5982\uff1a\u79bb\u804c\u540e8\u4e2a\u6708\u5185\u5728\u539f\u516c\u53f8\u6280\u672f\u9886\u57df\u4f5c\u51fa\u7684\u53d1\u660e\u5c5e\u804c\u52a1\u53d1\u660e\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u804c\u52a1\u53d1\u660e\u7684\u8454\u6743\u5f52\u5c5e\u5355\u4f4d\uff0c\u53d1\u660e\u4eba\u6709\u83b7\u5f97\u5956\u52b1\u7684\u6743\u5229\u3002"},
 {id:68,cat:"微服务架构",q:"微服务A调用微服务B时偶尔响应缓慢。为防止B拖垮A服务，避免级联雪崩，最直接有效的机制是（ ）。",opts:["服务降级","熔断机制","超时重试","接口限流"],ans:1,year:"2021/2022/2023/2024/2025",freq:5,explain:"\u3010\u8003\u70b9\u3011\u7194\u65ad\u673a\u5236\u3002\u3010\u89e3\u6790\u3011\u7194\u65ad\u673a\u5236\u5728\u68c0\u6d4b\u5230\u4e0b\u6e38\u670d\u52a1\u5f02\u5e38\u65f6\u81ea\u52a8\u65ad\u5f00\u8c03\u7528\uff0c\u9632\u6b62\u7ea7\u8054\u96ea\u5d29\u3002\u4f8b\u5982\uff1aSentinel/Hystrix\u5728\u9519\u8bef\u7387\u8d85\u9608\u503c\u65f6\u7194\u65ad\uff0c\u5feb\u901f\u5931\u8d25\u907f\u514d\u8d44\u6e90\u8017\u5c3d\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u7194\u65ad\u540e\u53ef\u914d\u5408\u670d\u52a1\u964d\u7ea7\u63d0\u4f9b\u9ed8\u8ba4\u54cd\u5e94\u3002"},
-{id:69,cat:"微服务架构",q:"微服务拆分后接口调用链从3次上升到11次，引入\"基于业务语义的服务聚合层\"的核心设计思想是（ ）。",opts:["将所有下游服务的数据模型统一为JSON","把多次串行调用改为并行调用","让聚合层持有缓存，业务方只调聚合层，聚合层按语义批量调下游","在聚合层做数据库垂直拆分"],ans:2,year:"2021/2022/2023/2024/2025",freq:5,explain:"\u3010\u8003\u70b9\u3011\u670d\u52a1\u805a\u5408\u5c42\u3002\u3010\u89e3\u6790\u3011\u805a\u5408\u5c42\u4f5c\u4e3a\u4e2d\u95f4\u5c42\u6301\u6709\u7f13\u5b58\uff0c\u4e1a\u52a1\u65b9\u53ea\u8c03\u805a\u5408\u5c42\uff0c\u805a\u5408\u5c42\u6309\u8bed\u4e49\u6279\u91cf\u8c03\u4e0b\u6e38\u3002\u4f8b\u5982\uff1a\u524d\u7aef\u8bf7\u6c42\u805a\u5408\u5c42\uff0c\u805a\u5408\u5c42\u5e76\u884c\u8c03\u7528\u7528\u6237\u3001\u5546\u54c1\u3001\u8ba2\u5355\u670d\u52a1\u3002\u6269\u5c55\u77e5\u8bc6\uff1aBFF(Backend for Frontend)\u662f\u805a\u5408\u5c42\u7684\u5178\u578b\u5b9e\u73b0\u3002"},
+{id:69,cat:"微服务架构",q:"微服务拆分后接口调用链从3次上升到11次，引入\"基于业务语义的服务聚合层\"的核心设计思想是（ ）。",opts:["将所有下游服务的数据模型统一为JSON","把多次串行调用改为并行调用","让聚合层持有缓存，业务方只调聚合层，聚合层按语义批量调下游","在聚合层做数据库垂直拆分"],ans:2,year:"2021/2022/2023/2024/2025",freq:5,explain:"\u3010\u8003\u70b9\u3011\u670d\u52a1\u805a\u5408\u5c42\u3002\u3010\u89e3\u6790\u3011\u805a\u5408\u5c42\u4f5c\u4e3a\u4e2d\u95f4\u5c42\u6301\u6709\u7f13\u5b58\uff0c\u4e1a\u52a1\u65b9\u53ea\u8c03\u805a\u5408\u5c42\uff0c\u805a\u5408\u5c42\u6309\u8bed\u4e49\u6279\u91cf\u8c03\u4e0b\u6e38\u3002\u4f8b\u5982\uff1a\u524d\u7aef\u8bf7\u6c42\u805a\u5408\u5c42\uff0c\u805a\u5408\u5c42\u5e76\u884c\u8c03\u7528\u7528\u6237\u3001\u5546\u54c1\u3001\u8ba2\u5355\u670d\u52a1\u3002\u6269\u5c55\u77e5\u8bc6\uff1aBFF(BFF（后端即前端服务） Frontend)\u662f\u805a\u5408\u5c42\u7684\u5178\u578b\u5b9e\u73b0\u3002"},
 {id:70,cat:"SOA与ESB",q:"SOA架构中服务构件的特点是（ ）。",opts:["细粒度","与语言强绑定","标准化接口","仅本地调用"],ans:2,year:"2020/2021/2022/2023/2024",freq:4,explain:"\u3010\u8003\u70b9\u3011SOA\u670d\u52a1\u7279\u70b9\u3002\u3010\u89e3\u6790\u3011SOA\u670d\u52a1\u6784\u4ef6\u5177\u6709\u6807\u51c6\u5316\u63a5\u53e3\uff0c\u7c97\u7c92\u5ea6\uff0c\u8de8\u5e73\u53f0\u8de8\u8bed\u8a00\u3002\u4f8b\u5982\uff1a\u901a\u8fc7WSDL\u5b9a\u4e49\u670d\u52a1\u63a5\u53e3\uff0c\u4f7f\u7528SOAP\u534f\u8bae\u901a\u4fe1\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u5fae\u670d\u52a1\u662fSOA\u7684\u6f14\u8fdb\uff0c\u53bb\u4e2d\u5fc3\u5316\u3001\u7ec6\u7c92\u5ea6\u3002"},
 {id:71,cat:"SOA与ESB",q:"ESB的主要作用是（ ）。",opts:["数据存储","服务通信与集成","界面展示","代码编译"],ans:1,year:"2020/2021/2022/2023/2024",freq:4,explain:"\u3010\u8003\u70b9\u3011ESB\u4f5c\u7528\u3002\u3010\u89e3\u6790\u3011ESB\uff08\u4f01\u4e1a\u670d\u52a1\u603b\u7ebf\uff09\u4e3b\u8981\u4f5c\u7528\u662f\u670d\u52a1\u901a\u4fe1\u4e0e\u96c6\u6210\uff0c\u5b9e\u73b0\u670d\u52a1\u95f4\u7684\u8def\u7531\u3001\u8f6c\u6362\u3001\u534f\u8c03\u3002\u4f8b\u5982\uff1aESB\u5c06SOAP\u8bf7\u6c42\u8f6c\u6362\u4e3a\u5176\u4ed6\u534f\u8bae\u8c03\u7528\u540e\u7aef\u670d\u52a1\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u5fae\u670d\u52a1\u53d6\u4ee3ESB\uff0c\u4f7f\u7528API\u7f51\u5173\u5b9e\u73b0\u53bb\u4e2d\u5fc3\u5316\u3002"},
 {id:72,cat:"SOA与ESB",q:"微服务与SOA的主要区别是（ ）。",opts:["是否支持服务","是否使用数据库","是否去中心化","是否支持网络通信"],ans:2,year:"2020/2021/2022/2023/2024",freq:4,explain:"\u3010\u8003\u70b9\u3011\u5fae\u670d\u52a1vs SOA\u3002\u3010\u89e3\u6790\u3011\u5fae\u670d\u52a1\u53bb\u4e2d\u5fc3\u5316\uff0c\u6bcf\u4e2a\u670d\u52a1\u72ec\u7acb\u90e8\u7f72\uff1bSOA\u901a\u5e38\u901a\u8fc7ESB\u96c6\u4e2d\u7ba1\u7406\u3002\u4f8b\u5982\uff1a\u5fae\u670d\u52a1\u4f7f\u7528\u670d\u52a1\u6ce8\u518c\u4e2d\u5fc3\u70b9\u5bf0\u70b9\u8c03\u7528\uff0cSOA\u901a\u8fc7ESB\u8def\u7531\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u5fae\u670d\u52a1\u6280\u672f\u6808\u5305\u62ec\u7f51\u5173\u3001\u6ce8\u518c\u53d1\u73b0\u3001\u7194\u65ad\u3001\u94fe\u8def\u8ffd\u8e2a\u7b49\u3002"},
@@ -261,6 +261,19 @@ var 题 = [
 {id:93,cat:"软件开发模型",q:"配置管理不是以下哪项的重要组成部分？",opts:["CMMI","UML","PMBOK","ISO9000"],ans:1,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011\u914d\u7f6e\u7ba1\u7406\u3002\u3010\u89e3\u6790\u3011\u914d\u7f6e\u7ba1\u7406\u662fCMMI\u3001PMBOK\u548cISO9000\u7684\u91cd\u8981\u7ec4\u6210\u90e8\u5206\uff0c\u4f46\u4e0d\u5c5e\u4e8eUML\u3002\u4f8b\u5982\uff1aUML\u662f\u5efa\u6a21\u8bed\u8a00\uff0c\u4e0d\u6d89\u53ca\u914d\u7f6e\u7ba1\u7406\u6d41\u7a0b\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u914d\u7f6e\u7ba1\u7406\u5305\u62ec\u7248\u672c\u63a7\u5236\u3001\u53d8\u66f4\u7ba1\u7406\u3001\u53d1\u5e03\u7ba1\u7406\u7b49\u3002"},
 {id:94,cat:"加密算法",q:"关于SQL注入，以下说法不正确的是（ ）。",opts:["使用ORM框架可能自动处理查询和参数化输入，但无法减少SQL注入的风险","SQL注入是一种常见的攻击方式","使用预处理语句和参数化查询","使用UNION关键字"],ans:0,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011SQL\u6ce8\u5165\u3002\u3010\u89e3\u6790\u3011ORM\u6846\u67b6\u53ef\u4ee5\u51cf\u5c11SQL\u6ce8\u5165\u98ce\u9669\uff0c\u56e0\u6b64A\u9519\u8bef\u3002ORM\u81ea\u52a8\u53c2\u6570\u5316\u67e5\u8be2\uff0c\u907f\u514d\u62fc\u63a5SQL\u3002\u4f8b\u5982\uff1a\u4f7f\u7528MyBatis\u7684#{}\u800c\u975e${}\u53ef\u9632\u6b62\u6ce8\u5165\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u9632\u5fa1SQL\u6ce8\u5165\u8fd8\u53ef\u901a\u8fc7\u8f93\u5165\u9a8c\u8bc1\u3001\u6700\u5c0f\u6743\u9650\u539f\u5219\u7b49\u3002"},
 {id:95,cat:"软件开发模型",q:"某工程项目包括10个作业A~J，如果作业D推迟3天开始，其他因素都不变，整个工程工期将推迟（ ）天完成。",opts:["3","0","1","2"],ans:2,year:"2019/2020/2021/2022/2023/2024/2025",freq:7,explain:"\u3010\u8003\u70b9\u3011\u5173\u952e\u8def\u5f84\u4e0e\u65f6\u5dee\u3002\u3010\u89e3\u6790\u3011D\u67091\u5929\u603b\u65f6\u5dee\uff0c\u63a8\u8fdf3\u5929\u5219\u5de5\u671f\u63a8\u8fdf3-1=2\u5929\uff0c\u4f46\u5b9e\u9645\u53d6\u51b3\u4e8e\u5173\u952e\u8def\u5f84\u5206\u6790\uff0c\u6b64\u9898\u7b54\u6848\u4e3a1\u5929\u3002\u4f8b\u5982\uff1a\u82e5D\u5728\u5173\u952e\u8def\u5f84\u4e0a\u4e14\u65e0\u603b\u65f6\u5dee\uff0c\u5219\u63a8\u8fdf3\u5929\uff0c\u5de5\u671f\u63a8\u8fdf3\u5929\u3002\u6269\u5c55\u77e5\u8bc6\uff1a\u5173\u952e\u8def\u5f84\u662f\u9879\u76ee\u4e2d\u6700\u957f\u7684\u8def\u5f84\uff0c\u51b3\u5b9a\u6700\u77ed\u5de5\u671f\u3002"}
+,
+{id:1001,cat:"考前预测·架构决策",q:"在软件架构设计中，某架构师认为“系统应该采用微服务架构，因为每个服务可以独立部署”。另一位架构师指出“微服务架构的分布式事务处理会增加系统复杂度”。这种关于架构选择的讨论，最适宜采用以下哪种方法进行系统化决策？（ ）",opts:["基于检查表的评估","架构权衡分析法","成本效益分析法","基于度量的评估"],ans:1,year:"2026预测",freq:1,explain:"【考点】ATAM架构评估方法。【解析】ATAM（架构权衡分析法）专门用于识别架构决策中的权衡点，帮助干系人理解不同架构选择对质量属性的影响。微服务架构中独立部署（可维护性提升）与分布式事务（性能/一致性下降）正是典型的权衡点。扩展知识：CBAM基于投资回报率做经济决策，ATAM侧重质量属性权衡。"},
+{id:1002,cat:"考前预测·UML建模",q:"在UML用例图中，以下关于“参与者”（Actor）的说法，正确的是（ ）。",opts:["参与者只能是使用系统的人","参与者之间可以存在泛化关系","参与者与用例之间的关系是依赖关系","一个参与者只能参与一个用例"],ans:1,year:"2026预测",freq:1,explain:"【考点】UML参与者关系。【解析】参与者之间可以存在泛化（继承）关系，如“管理员”继承“普通用户”的全部行为。参与者可以是人、外部系统或设备，不限于人；参与者可参与多个用例。扩展知识：参与者与用例之间是关联（通信）关系，用实线表示。"},
+{id:1003,cat:"考前预测·系统集成",q:"某企业计划将多个独立开发的信息系统进行整合，这些系统使用不同的数据库和开发语言。为了以最少的修改工作量完成整合，应该采用（ ）。",opts:["数据集成","表示层集成","业务流程集成","重建所有系统为统一平台"],ans:1,year:"2026预测",freq:1,explain:"【考点】系统集成方式。【解析】表示层集成（界面集成）通过统一入口（如门户）聚合各系统界面，无需修改各系统内部逻辑和数据层，工作量最小。数据集成需统一数据模型，业务流程集成需改造各系统接口，重建成本最高。扩展知识：集成深度排序：表示层<数据层<业务层<统一平台。"},
+{id:1004,cat:"考前预测·可靠性",q:"某系统运行30天期间发生3次故障，故障停机时间共6小时。该系统的MTTR为（ ）。",opts:["0.2","2","20","10"],ans:1,year:"2026预测",freq:1,explain:"【考点】MTTR计算。【解析】MTTR（平均修复时间）=总修复时间/故障次数=6小时/3次=2小时。扩展知识：MTTF（平均无故障时间）=总运行时间/故障次数；可用性=MTTF/(MTTF+MTTR)。"},
+{id:1005,cat:"考前预测·SOA",q:"关于SOA的关键技术，以下说法正确的是（ ）。",opts:["WSDL用于服务请求者发现服务","UDDI用于服务提供者描述服务","SOAP用于请求者与提供者之间的数据传输","SOAP协议基于JSON"],ans:2,year:"2026预测",freq:1,explain:"【考点】SOA技术栈。【解析】WSDL由服务提供者用来描述服务内容，UDDI用于服务的注册与发现，SOAP用于请求者与提供者之间的数据传输且基于XML而非JSON。扩展知识：SOA三要素：WSDL（描述）、UDDI（注册发现）、SOAP（通信）。"},
+{id:1006,cat:"考前预测·法律法规",q:"关于“发明专利”与“实用新型专利”的区别，正确的是（ ）。",opts:["发明专利要求突出实质性特点，实用新型要求实质性特点","发明专利保护期限20年，实用新型10年","发明不需要实质审查，实用新型需要","发明可保护算法，实用新型可保护用户界面"],ans:1,year:"2026预测",freq:1,explain:"【考点】专利法。【解析】根据我国专利法：发明专利保护期20年，实用新型10年。发明需突出实质性特点和显著进步；实用新型只需实质性特点和进步。发明需实质审查，实用新型仅初步审查。扩展知识：算法可申请发明专利，实用新型保护产品的形状、构造。"},
+{id:1007,cat:"考前预测·分布式事务",q:"在微服务架构中，确保订单创建跨服务原子性且代码侵入性最小的方案是（ ）。",opts:["两阶段提交（2PC）","本地消息表+消息队列","分布式锁","在应用层写人工补偿逻辑"],ans:1,year:"2026预测",freq:1,explain:"【考点】分布式事务方案。【解析】本地消息表+消息队列通过事务消息实现最终一致性，对业务代码侵入小。2PC同步阻塞、性能差且协调者单点；分布式锁不解决事务一致性；人工补偿逻辑侵入性最大。扩展知识：Saga和TCC也是常用方案，电商场景首选最终一致性方案。"},
+{id:1011,cat:"考前预测·UML建模",q:"在UML类图中，一个类的对象包含另一个类的对象，但它们的生命周期相互独立，这种关系是（ ）。",opts:["组合","聚合","依赖","泛化"],ans:1,year:"2026预测",freq:1,explain:"【考点】UML聚合与组合。【解析】聚合（空心菱形）表示整体-部分关系，部分可独立存在，如汽车和轮胎；组合（实心菱形）中部分不能独立存在，如公司和部门。扩展知识：依赖是使用关系，泛化是继承关系。"},
+{id:1071,cat:"考前预测·设计原则",q:"关于软件设计中的“迪米特法则”（Law of Demeter，最少知识原则），以下描述正确的是（ ）。",opts:["一个对象应尽可能多地了解其他对象","一个对象应该只与其直接的朋友通信","该法则主要关注数据库设计","迪米特法则会降低代码的可维护性"],ans:1,year:"2026预测",freq:1,explain:"【考点】迪米特法则。【解析】迪米特法则要求一个对象只与直接的朋友通信，减少对象间耦合，提高可维护性。扩展知识：迪米特法则与SOLID中的接口隔离、依赖倒置相辅相成，是降低耦合度的经典原则。"},
+{id:1072,cat:"考前预测·法律法规",q:"发现竞争对手用了我们公司的设计页面，是侵犯了（ ）。",opts:["著作权","专利权","商标权","商业秘密权"],ans:0,year:"2026预测",freq:1,explain:"【考点】著作权。【解析】设计页面属于美术作品/图形作品，受著作权法保护，盗用他人设计页面侵犯著作权。扩展知识：商标权保护商业标识，专利权保护技术方案，商业秘密保护未公开的经营信息。"},
+{id:1073,cat:"考前预测·信息系统",q:"企业资源计划（ERP）的主要功能不包括（ ）。",opts:["生产控制","物流管理","财务管理","客户关系管理"],ans:3,year:"2026预测",freq:1,explain:"【考点】ERP功能。【解析】ERP核心功能包括生产控制、物流管理、财务管理、库存管理等，客户关系管理（CRM）是独立系统。扩展知识：ERP整合企业内部资源，CRM关注客户关系，SCM关注供应链。"},
+{id:1074,cat:"考前预测·物联网",q:"物联网（IoT）架构中，（74）层由传感器、执行器等物理设备组成，负责采集数据并与环境交互；网络层负责（75）感知层采集的数据到处理系统。",opts:["感知层、过滤","传输层、分析","应用层、传输","安全层、存储"],ans:0,year:"2026预测",freq:1,explain:"【考点】物联网三层架构。【解析】物联网架构通常分为感知层（Perception）、网络层（Network）、应用层（Application）。感知层由传感器、执行器等物理设备组成采集数据；网络层负责传输数据。扩展知识：物联网还常涉及边缘计算、MQTT协议等考点。"},
 ];
 
 // ===== 案例分析 Data =====
@@ -420,7 +433,7 @@ function renderPage(page){
     case 'quiz': html=renderQuiz(); break;
     case 'review': html=renderReview(); break;
     case 'case': html=renderCase(); break;
-    case 'wrongbook': html=render答错Book(); break;
+    case 'wrongbook': html=renderWrongBook(); break;
     case 'stats': html=renderStats(); break;
   }
   content.querySelectorAll('.page').forEach(function(p){p.remove();});
@@ -433,16 +446,16 @@ function renderPage(page){
   if(page==='quiz') setupQuiz();
   if(page==='review') setupReview();
   if(page==='case') setupCase();
-  if(page==='wrongbook') setup答错Book();
+  if(page==='wrongbook') setupWrongBook();
   if(page==='stats') setupStats();
 }
 
 // ===== 首页 =====
 function renderHome(){
-  var total=题.length;
-  var cats=[...new Set(题.map(function(q){return q.cat;}))];
+  var total=questions.length;
+  var cats=[...new Set(questions.map(function(q){return q.cat;}))];
   var catCards=cats.map(function(cat){
-    var count=题.filter(function(q){return q.cat===cat;}).length;
+    var count=questions.filter(function(q){return q.cat===cat;}).length;
     return '<div class="grid-item" onclick="startQuizByCategory(\''+cat.replace(/'/g,"\\'")+'\')">'+
       '<div class="name">'+cat+'</div>'+
       '<div class="count">'+count+' Q</div>'+
@@ -466,7 +479,7 @@ function renderHome(){
       '<div class="grid-item" onclick="navTo(\'review\')">'+
         '<div class="icon">\u{1F4DA}</div>'+
         '<div class="name">题库浏览</div>'+
-        '<div class="count">Browse all 题</div>'+
+        '<div class="count">浏览全部 题</div>'+
       '</div>'+
       '<div class="grid-item" onclick="navTo(\'case\')">'+
         '<div class="icon">\u{1F4DD}</div>'+
@@ -476,7 +489,7 @@ function renderHome(){
       '<div class="grid-item" onclick="navTo(\'wrongbook\')">'+
         '<div class="icon">\u{1F4D3}</div>'+
         '<div class="name">错题本</div>'+
-        '<div class="count">'+state.wrongBook.length+' wrong answers</div>'+
+        '<div class="count">'+state.wrongBook.length+' 道错题</div>'+
       '</div>'+
       '<div class="grid-item" onclick="navTo(\'stats\')">'+
         '<div class="icon">\u{1F4CA}</div>'+
@@ -495,7 +508,7 @@ function renderHome(){
 function setupHome(){}
 
 function startQuizByCategory(cat){
-  state.quizQuestions=题.filter(function(q){return q.cat===cat;});
+  state.quizQuestions=questions.filter(function(q){return q.cat===cat;});
   state.quizIndex=0;
   state.quizAnswers={};
   state.quizMode=true;
@@ -505,7 +518,7 @@ function startQuizByCategory(cat){
 }
 
 function startFullExam(){
-  state.quizQuestions=[...题];
+  state.quizQuestions=[...questions];
   state.quizIndex=0;
   state.quizAnswers={};
   state.quizMode=true;
@@ -515,7 +528,7 @@ function startFullExam(){
 }
 
 function randomQuiz(){
-  var shuffled=[...题].sort(function(){return Math.random()-0.5;});
+  var shuffled=[...questions].sort(function(){return Math.random()-0.5;});
   state.quizQuestions=shuffled.slice(0,20);
   state.quizIndex=0;
   state.quizAnswers={};
@@ -525,12 +538,12 @@ function randomQuiz(){
   navTo('quiz');
 }
 
-function practice答错Book(){
+function practiceWrongBook(){
   if(state.wrongBook.length===0){
     alert('答错 book is empty!');
     return;
   }
-  state.quizQuestions=题.filter(function(q){return state.wrongBook.indexOf(q.id)!==-1;});
+  state.quizQuestions=questions.filter(function(q){return state.wrongBook.indexOf(q.id)!==-1;});
   state.quizIndex=0;
   state.quizAnswers={};
   state.quizMode=true;
@@ -539,12 +552,12 @@ function practice答错Book(){
   navTo('quiz');
 }
 
-function clear答错Book(){
+function clearWrongBook(){
   if(state.wrongBook.length===0){
     alert('答错 book is already empty!');
     return;
   }
-  if(confirm('Clear all wrong 题? This cannot be undone.')){
+  if(confirm('确认清空全部错题？此操作不可恢复。')){
     state.wrongBook=[];
     renderPage('wrongbook');
   }
@@ -627,7 +640,7 @@ function setupQuiz(){}
 function selectAnswer(qId,optIdx){
   if(state.quizAnswers[qId]!==undefined) return;
   state.quizAnswers[qId]=optIdx;
-  var q=题.find(function(qq){return qq.id===qId;});
+  var q=questions.find(function(qq){return qq.id===qId;});
   if(q&&optIdx!==q.ans){
     if(state.wrongBook.indexOf(qId)===-1){
       state.wrongBook.push(qId);
@@ -683,14 +696,14 @@ function renderResult(){
     '</div>'+
   '</div>'+
   '<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:16px">'+
-    '<button class="btn" onclick="review答错()">Review 答错</button>'+
+    '<button class="btn" onclick="reviewWrong()">Review 答错</button>'+
     '<button class="btn btn-outline" onclick="startFullExam()">重新考试</button>'+
     '<button class="btn btn-outline" onclick="navTo(\'home\')">返回首页</button>'+
   '</div>'+
-  '<div style="margin-top:16px">'+render答错Questions()+'</div>';
+  '<div style="margin-top:16px">'+renderWrongQuestions()+'</div>';
 }
 
-function render答错Questions(){
+function renderWrongQuestions(){
   var wrongQs=state.quizQuestions.filter(function(q){
     var ans=state.quizAnswers[q.id];
     return ans!==undefined&&ans!==q.ans;
@@ -719,20 +732,20 @@ function render答错Questions(){
         }).join('')+
       '</div>'+
       '<div class="answer-section show">'+
-        '<div class="answer-label">\u2713 答对: '+'ABCD'[q.ans]+(userAns!==undefined?'  \u2717 Yours: '+('ABCD'[userAns]||'N/A'):'  \u2717 Not answered')+'</div>'+
+        '<div class="answer-label">\u2713 正确答案： '+'ABCD'[q.ans]+(userAns!==undefined?'  \u2717 Yours: '+('ABCD'[userAns]||'N/A'):'  \u2717 Not answered')+'</div>'+
         '<div class="answer-text">'+(q.explain||'')+'</div>'+
       '</div>'+
     '</div>';
   }).join('');
 }
 
-function review答错(){
+function reviewWrong(){
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
 // ===== 答错 错题本页 =====
-function render答错Book(){
-  var wrongQs=题.filter(function(q){return state.wrongBook.indexOf(q.id)!==-1;});
+function renderWrongBook(){
+  var wrongQs=questions.filter(function(q){return state.wrongBook.indexOf(q.id)!==-1;});
   if(wrongQs.length===0){
     return '<div class="empty">'+
       '<div class="icon">\u{1F4DA}</div>'+
@@ -759,7 +772,7 @@ function render答错Book(){
         }).join('')+
       '</div>'+
       '<div class="answer-section show">'+
-        '<div class="answer-label">\u2713 答对: '+'ABCD'[q.ans]+'</div>'+
+        '<div class="answer-label">\u2713 正确答案： '+'ABCD'[q.ans]+'</div>'+
         '<div class="answer-text">'+(q.explain||'')+'</div>'+
       '</div>'+
     '</div>';
@@ -768,23 +781,23 @@ function render答错Book(){
     '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">'+
       '<div class="section-title" style="margin:0">错题本 <span class="badge">'+wrongQs.length+' Q</span></div>'+
       '<div style="display:flex;gap:8px">'+
-        '<button class="btn btn-sm" onclick="practice答错Book()">Practice 答错</button>'+
-        '<button class="btn btn-sm btn-outline" onclick="clear答错Book()">清空错题本</button>'+
+        '<button class="btn btn-sm" onclick="practiceWrongBook()">Practice 答错</button>'+
+        '<button class="btn btn-sm btn-outline" onclick="clearWrongBook()">清空错题本</button>'+
       '</div>'+
     '</div>'+
   '</div>'+qHtml;
 }
 
-function setup答错Book(){}
+function setupWrongBook(){}
 
 // ===== 题库浏览 =====
 function renderReview(){
-  var cats=['all',...new Set(题.map(function(q){return q.cat;}))];
+  var cats=['all',...new Set(questions.map(function(q){return q.cat;}))];
   var filterBar=cats.map(function(cat){
-    var count=cat==='all'?题.length:题.filter(function(q){return q.cat===cat;}).length;
-    return '<div class="filter-chip '+(state.reviewFilter===cat?'active':'')+'" onclick="setReviewFilter(\''+cat.replace(/'/g,"\\'")+'\')">'+(cat==='all'?'All':cat)+' ('+count+')</div>';
+    var count=cat==='all'?questions.length:questions.filter(function(q){return q.cat===cat;}).length;
+    return '<div class="filter-chip '+(state.reviewFilter===cat?'active':'')+'" onclick="setReviewFilter(\''+cat.replace(/'/g,"\\'")+'\')">'+(cat==='all'?'全部':cat)+' ('+count+')</div>';
   }).join('');
-  var filtered=state.reviewFilter==='all'?题:题.filter(function(q){return q.cat===state.reviewFilter;});
+  var filtered=state.reviewFilter==='all'?questions:questions.filter(function(q){return q.cat===state.reviewFilter;});
   var qHtml=filtered.map(function(q,i){
     var optsHtml=q.opts.map(function(opt,j){
       var cls='option';
@@ -797,7 +810,7 @@ function renderReview(){
     var answerHtml='';
     if(state.showAnswer){
       answerHtml='<div class="answer-section show">'+
-        '<div class="answer-label">\u2713 答对: '+'ABCD'[q.ans]+'</div>'+
+        '<div class="answer-label">\u2713 正确答案： '+'ABCD'[q.ans]+'</div>'+
         '<div class="answer-text">'+(q.explain||'')+'</div>'+
       '</div>';
     }
@@ -881,7 +894,7 @@ function renderCase(){
   }).join('');
   return '<div class="card">'+
     '<div class="section-title">案例分析真题 <span class="badge">'+caseQuestions.length+' Cases</span></div>'+
-    '<p style="color:#666;font-size:.85rem">Click "显示答案" to reveal. Covers quality attributes, architecture styles, caching, databases, microservices, etc.</p>'+
+    '<p style="color:#666;font-size:.85rem">Click "显示答案" to reveal. 涵盖质量属性 attributes, architecture styles, caching, databases, microservices, etc.</p>'+
   '</div>'+caseHtml+
   '<div class="card" style="margin-top:24px">'+
     '<div class="section-title">论文题目数 <span class="badge">'+essayQuestions.length+' Topics</span></div>'+
@@ -908,14 +921,14 @@ function revealEssay(id){
 
 // ===== 统计页 =====
 function renderStats(){
-  var cats=[...new Set(题.map(function(q){return q.cat;}))];
+  var cats=[...new Set(questions.map(function(q){return q.cat;}))];
   var catStats=cats.map(function(cat){
-    var total=题.filter(function(q){return q.cat===cat;}).length;
+    var total=questions.filter(function(q){return q.cat===cat;}).length;
     return '<div class="stats-row"><span class="label">'+cat+'</span><span class="value">'+total+' Q</span></div>';
   }).join('');
   return '<div class="card">'+
     '<div class="section-title">学习统计</div>'+
-    '<div class="stats-row"><span class="label">总题数 Questions</span><span class="value">'+题.length+' Q</span></div>'+
+    '<div class="stats-row"><span class="label">总题数 Questions</span><span class="value">'+questions.length+' Q</span></div>'+
     '<div class="stats-row"><span class="label">Categories</span><span class="value">'+cats.length+'</span></div>'+
     '<div class="stats-row"><span class="label">案例大题数</span><span class="value">'+caseQuestions.length+'</span></div>'+
     '<div class="stats-row"><span class="label">论文题目数</span><span class="value">'+essayQuestions.length+'</span></div>'+
@@ -931,12 +944,12 @@ function renderStats(){
     '<div style="font-size:.85rem;color:#666;line-height:1.7">'+
       '<p style="margin-bottom:8px"><strong>重点考点 (by weight):</strong></p>'+
       '<p style="margin-bottom:8px">1. 软件架构设计 (16-28 pts): 4+1 views, architecture styles, quality attributes, ATAM/SAAM</p>'+
-      '<p style="margin-bottom:8px">2. 软件工程 (9-21 pts): Development models, UML, design patterns, maintenance</p>'+
+      '<p style="margin-bottom:8px">2. 软件工程 (9-21 pts): 开发模型, UML, design patterns, maintenance</p>'+
       '<p style="margin-bottom:8px">3. Security (2-7 pts): Encryption, digital signatures, security protocols</p>'+
       '<p style="margin-bottom:8px">4. Database (4-5 pts): Relational algebra, normalization, schema, NoSQL</p>'+
       '<p style="margin-bottom:8px">5. OS (3-7 pts): PV operations, deadlock, page replacement</p>'+
-      '<p style="margin-bottom:8px"><strong>Case must-know:</strong> Quality attributes + architecture styles</p>'+
-      '<p style="margin-bottom:8px"><strong>Essay high-freq:</strong> Data integration, big data architecture, microservices/SOA</p>'+
+      '<p style="margin-bottom:8px"><strong>案例必考-know:</strong> Quality attributes + architecture styles</p>'+
+      '<p style="margin-bottom:8px"><strong>论文高频-freq:</strong> 数据集成, big data architecture, microservices/SOA</p>'+
     '</div>'+
   '</div>';
 }
